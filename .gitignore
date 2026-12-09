@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# Next.js build & caches
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment & secrets (never commit API keys)
+.env
+.env.local
+.env*.local
+.env.*
+
+# Rendered demo videos & temporary frame-capture folders
+*.mp4
+*.mov
+*.webm
+frames/
+public/showcase/
+scratch/
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
